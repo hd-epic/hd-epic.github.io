@@ -12,7 +12,7 @@ cover: true
 ## News
 
 
-- **January 2026**: Frame-wise intermediate data has now been released! [Available here](https://uob-my.sharepoint.com/:f:/g/personal/jc17360_bristol_ac_uk/IgCCGb5qDbiOR7cmj1R9OyUWAXQFYL7FP_d0eMzB4ENPVQk?e=RYfSIA).
+- **January 2026**: Frame-wise intermediate data has now been released! [Available here](https://uob-my.sharepoint.com/:f:/r/personal/jc17360_bristol_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjc17360%5Fbristol%5Fac%5Fuk%2FDocuments%2FHD%2DEPIC%20Intermediate%20Data&share=cgqCGb5qDbiOR7cmj1R9OyUWEgUDAMPo4d8dhwcCNiZWoWs5Ew).
 - **June 2025**: VQA Challenge results are announced! [Check here](#vqa-challenge).
 - **May 2025**: Eye-Gaze Priming data has now been released! [Annotations link](https://github.com/hd-epic/hd-epic-annotations)
 - **April 2025**: VQA Challenge Benchmark is online now! [Challenge link](https://www.codabench.org/competitions/13645/).
@@ -27,7 +27,7 @@ Diversity in HD-EPIC, which is filmed over 3 days in-the-wild, resulting in many
 
 ## Intermediate Data
 
-We have released [**intermediate data**](https://uob-my.sharepoint.com/:f:/g/personal/jc17360_bristol_ac_uk/IgCCGb5qDbiOR7cmj1R9OyUWAXQFYL7FP_d0eMzB4ENPVQk?e=RYfSIA) for HD-EPIC, aligned to the MP4 videos, providing per-video **Aria glasses device calibration** and **frame-wise camera pose and gaze information**.
+We have released [**intermediate data**](https://uob-my.sharepoint.com/:f:/r/personal/jc17360_bristol_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjc17360%5Fbristol%5Fac%5Fuk%2FDocuments%2FHD%2DEPIC%20Intermediate%20Data&share=cgqCGb5qDbiOR7cmj1R9OyUWEgUDAMPo4d8dhwcCNiZWoWs5Ew) for HD-EPIC, aligned to the MP4 videos, providing per-video **Aria glasses device calibration** and **frame-wise camera pose and gaze information**.
 
 **Includes:**
 - Per-video static device calibration (cameras and sensors), including sensor to device transforms
