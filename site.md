@@ -283,7 +283,7 @@ In Recipe, models struggle when steps have common objects or actions. In Ingredi
 <!-- **Early Access Data available here**: <a href="https://uob-my.sharepoint.com/:f:/g/personal/xy23932_bristol_ac_uk/Er39VjjlqKJFkNXp_tYdDaYBq-AOYKDouLM-Ph2X9M3Djw?e=v6EfVB">OneDrive</a><br> -->
 **Dataset Link**: <a href="https://data.bris.ac.uk/data/dataset/3cqb5b81wk2dc2379fx1mrxh47">Link</a>.<br>
 
-**Alternate Download Link** (without VRS files): [OneDrive](https://uob-my.sharepoint.com/:f:/g/personal/wq23021_bristol_ac_uk/IgA0PLwURLmfQZOl_J256iZtAY_uzFr0gTXVMWCWY4MSGd0?e=pZwvVI)
+**Alternate Download Link** (without VRS files): [OneDrive](https://uob-my.sharepoint.com/:f:/r/personal/wq23021_bristol_ac_uk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fwq23021%5Fbristol%5Fac%5Fuk%2FDocuments%2FHD%2DEPIC&share=cgo0PLwURLmfQZOl%5FJ256iZtEgUD09FUM4DiPUQkIOHWXz7TBA)
 
 **Note**: The link above contains the following files:
 - Audio-HDF5: 27 GB
